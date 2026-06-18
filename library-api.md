@@ -23,3 +23,6 @@ The server returns a `200 OK` status code along with a JSON body. Key fields inc
 
 * `numFound`: The total number of books matching the search term in the database.
 * `title`: The official text name of the book.
+
+### 4. Support
+For questions about this documentation, contact the API team at `support@example.com`.
